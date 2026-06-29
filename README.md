@@ -46,7 +46,6 @@ shopping-cart/
 ├── server/        # Backend
 └── README.md
 ```
-
 ---
 
 ## ⚙️ Installation
